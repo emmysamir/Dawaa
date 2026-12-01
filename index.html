@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Dawaa Assistant | مساعد دواء</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <aside id="side">
+    <div class="brand"><span class="logo">+</span><b>Dawaa</b></div>
+    <button id="newChat" class="new"></button>
+    <div class="lbl" id="histLbl"></div>
+    <nav id="hist"></nav>
+    <div class="foot">
+      <button id="lang" class="pill">العربية</button>
+      <button id="theme" class="pill">🌙</button>
+    </div>
+  </aside>
+  <div id="scrim"></div>
+  <section class="main">
+    <header>
+      <button id="menu" class="icon" aria-label="Menu">☰</button>
+      <div class="title"><b id="ttl"></b><span class="badge" id="badge"></span></div>
+      <span class="online"><i></i><span id="onl"></span></span>
+    </header>
+    <div id="chat"><div id="welcome" class="welcome"><div class="wlogo">+</div><h2 id="wh"></h2><p id="ws"></p><div class="chips" id="wc"></div></div><div id="msgs"></div></div>
+    <footer>
+      <div class="composer">
+        <button id="attach" class="icon" aria-label="Attach">📎</button><input id="file" type="file" accept="image/*" hidden>
+        <textarea id="inp" rows="1"></textarea>
+        <button id="send" class="send" aria-label="Send">↑</button>
+      </div>
+      <p id="disc" class="disc"></p>
+    </footer>
+  </section>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
